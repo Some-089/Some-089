@@ -1,16 +1,31 @@
-## Hi there 👋
+👋 Hi, I'm a Developer in Progress!
 
-<!--
-**Some-089/Some-089** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Welcome to My GitHub Profile!
 
-Here are some ideas to get you started:
+I'm an aspiring developer who loves learning new technologies, exploring programming, and building new things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+
+- Programming Fundamentals
+- Git & GitHub
+- Web Development
+- Problem Solving
+
+🎯 My Goals
+
+- Build interesting projects
+- Improve my coding skills
+- Contribute to open-source projects
+- Connect with other developers
+
+🛠️ Technologies
+
+- Git & GitHub
+- AI & ML (Learning)
+- Java (Learning)
+
+📫 Connect With Me
+
+- GitHub: Follow me here!
+
+⭐ Thanks for visiting my profile!
